@@ -211,3 +211,14 @@ JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (main)
 $ git push -u origin main
 branch 'main' set up to track 'origin/main'.
 Everything up-to-date
+
+Undo the last commit but keep the changes staged
+git reset --soft HEAD~1
+
+
+Undo the last commit and unstage changes
+git reset HEAD~1
+
+
+Completely undo last commit and discard changes
+git reset --hard HEAD~1
