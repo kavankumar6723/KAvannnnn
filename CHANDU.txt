@@ -1,0 +1,213 @@
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ
+$ git init
+Initialized empty Git repository in C:/Users/JAVA-14/Desktop/GODZ/.git/
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        index.html
+        script.js
+        style.css
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git add .
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git commit -m "Start Point"
+[master (root-commit) 04e5ac5] Start Point
+ 3 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 index.html
+ create mode 100644 script.js
+ create mode 100644 style.css
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git branch html
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git switch html
+Switched to branch 'html'
+
+WRITE HTML CODE
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (html)
+$ git add index.html
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (html)
+$ git commit -m "html structure"
+[html 3fb865f] html structure
+ 1 file changed, 9 insertions(+)
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (html)
+$ git switch master
+Switched to branch 'master'
+
+WRITE HTML CODE AND CHANGE
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git add index.html
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git commit -m "html structure"
+[master 8060d28] html structure
+ 1 file changed, 9 insertions(+)
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git branch css
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git switch css
+Switched to branch 'css'
+
+WRITE CSS CODE
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (css)
+$ git add style.css
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (css)
+$ git commit -m "css basic"
+[css 2e7d20f] css basic
+ 1 file changed, 7 insertions(+)
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (css)
+$ git switch master
+Switched to branch 'master'
+
+WRITE CSS CODE AND CHANGE
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git add style.css
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git commit -m "css basic1"
+[master d2c1d7e] css basic1
+ 1 file changed, 7 insertions(+)
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git branch js
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git switch js
+Switched to branch 'js'
+
+WRITE JS CODE AND HTML CODE(LINK) 
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (js)
+$ git add index.html script.js
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (js)
+$ git commit -m "JS basic"
+[js 957f545] JS basic
+ 2 files changed, 9 insertions(+)
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (js)
+$ git switch master
+Switched to branch 'master'
+
+WRITE JS CODE AND HTML CODE
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git add index.html script.js
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git commit -m "change html and js"
+[master 7904a2e] change html and js
+ 2 files changed, 12 insertions(+), 2 deletions(-)
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git switch html
+Switched to branch 'html'
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (html)
+$ git merge css
+Auto-merging index.html
+CONFLICT (content): Merge conflict in index.html
+Automatic merge failed; fix conflicts and then commit the result.
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (html|MERGING)
+$ git status
+On branch html
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Changes to be committed:
+        modified:   style.css
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+        both modified:   index.html
+
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (html|MERGING)
+$ git add index.html
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (html|MERGING)
+$ git commit -m "Resolve merge conflict in index.html - merged css into html"
+[html 0d919c9] Resolve merge conflict in index.html - merged css into html
+
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (html)
+$ git merge js
+Auto-merging index.html
+CONFLICT (content): Merge conflict in index.html
+Automatic merge failed; fix conflicts and then commit the result.
+
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (html|MERGING)
+$ git add index.html
+
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (html|MERGING)
+$ git commit -m "Merge branch 'css' into html — resolve conflicts"
+[html a260854] Merge branch 'css' into html — resolve conflicts
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (html)
+$ git switch master
+Switched to branch 'master'
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git merge html
+Auto-merging index.html
+CONFLICT (content): Merge conflict in index.html
+Auto-merging script.js
+CONFLICT (content): Merge conflict in script.js
+Automatic merge failed; fix conflicts and then commit the result.
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master|MERGING)
+$ git add index.html
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master|MERGING)
+$ git commit -m "final last merge"
+[master 7666b74] final last merge
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (master)
+$ git branch -M main
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (main)
+$ git remote add origin https://github.com/kavankumar6723/Mychandu.git
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (main)
+$ git push -u origin main
+info: please complete authentication in your browser...
+Enumerating objects: 34, done.
+Counting objects: 100% (34/34), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (32/32), done.
+Writing objects: 100% (34/34), 4.82 KiB | 705.00 KiB/s, done.
+Total 34 (delta 11), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (11/11), done.
+To https://github.com/kavankumar6723/Mychandu.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+JAVA-14@DESKTOP-R5A4FBV MINGW64 ~/Desktop/GODZ (main)
+$ git push -u origin main
+branch 'main' set up to track 'origin/main'.
+Everything up-to-date
