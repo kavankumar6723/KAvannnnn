@@ -222,3 +222,6 @@ git reset HEAD~1
 
 Completely undo last commit and discard changes
 git reset --hard HEAD~1
+
+
+git restore <filename>
